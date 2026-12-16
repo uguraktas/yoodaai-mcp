@@ -1,0 +1,26 @@
+{
+	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+	"name": "pro.yoodaai/yoodaai",
+	"title": "YoodaAI",
+	"description": "Interview prep from your AI app: your YoodaAI resume, profile, mock interview reports and questions.",
+	"version": "1.0.0",
+	"websiteUrl": "https://www.yoodaai.pro/mcp",
+	"icons": [
+		{
+			"src": "https://www.yoodaai.pro/images/yoodaai-logo.png",
+			"mimeType": "image/png",
+			"sizes": ["250x250"]
+		},
+		{
+			"src": "https://www.yoodaai.pro/icon.svg",
+			"mimeType": "image/svg+xml",
+			"sizes": ["any"]
+		}
+	],
+	"remotes": [
+		{
+			"type": "streamable-http",
+			"url": "https://app.yoodaai.pro/api/mcp"
+		}
+	]
+}
